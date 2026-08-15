@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painel | Shopping Leite & Produção</title><link rel="stylesheet" href="css/styles.css"></head>
+<body class="admin-body">
+<header class="admin-header"><div class="container nav"><a class="brand" href="index.html"><span class="brand-mark">SL</span><span><strong>SHOPPING</strong><small>PAINEL ADMINISTRATIVO</small></span></a><div class="admin-top-actions"><a class="btn btn-soft" href="index.html">Ver site</a><button class="btn btn-outline hidden" id="logout">Sair</button></div></div></header>
+<main class="container admin-main">
+<div id="demoNotice" class="notice"><strong>Modo demonstração:</strong> funciona neste navegador. Para uso definitivo em qualquer aparelho, configure o Supabase conforme o README.</div>
+<section id="login" class="login-card hidden"><span class="eyebrow">ACESSO RESTRITO</span><h1>Entrar no painel</h1><form id="loginForm" class="form-stack"><label>E-mail<input id="email" type="email" required></label><label>Senha<input id="password" type="password" required></label><button class="btn btn-primary">Entrar</button><p id="loginMsg"></p></form></section>
+<section id="dashboard">
+<div class="admin-title"><div><span class="eyebrow">GESTÃO DOS CLASSIFICADOS</span><h1>Animais</h1></div><button class="btn btn-primary" id="newBtn">+ Adicionar animal</button></div>
+<div class="admin-stats"><article><span>Total</span><strong id="aTotal">0</strong></article><article><span>Disponíveis</span><strong id="aAvail">0</strong></article><article><span>Vendidos</span><strong id="aSold">0</strong></article><article><span>Destaques</span><strong id="aFeat">0</strong></article></div>
+<div class="admin-toolbar"><input id="adminSearch" placeholder="Buscar lote, nome, raça ou vendedor"><select id="adminStatus"><option value="">Todos</option><option value="available">Disponíveis</option><option value="sold">Vendidos</option><option value="hidden">Ocultos</option></select></div>
+<div id="adminList" class="admin-list"></div>
+</section>
+</main>
+<dialog id="formDialog" class="modal admin-modal"><button class="modal-close" id="formClose">×</button>
+<form id="animalForm"><input type="hidden" id="animalId"><span class="eyebrow">CADASTRO DO ANIMAL</span><h2 id="formTitle">Novo animal</h2>
+<div class="form-grid">
+<label>Lote<input id="lot"></label><label>Nome<input id="name" required></label><label>Raça<input id="breedA" placeholder="Girolando" required></label>
+<label>Grau de sangue<input id="blood" placeholder="3/4"></label><label>Categoria<select id="categoryA"><option>Vaca em lactação</option><option>Vaca prenhe</option><option>Novilha</option><option>Novilha inseminada</option><option>Bezerra</option><option>Touro</option></select></label>
+<label>Produtor / vendedor<input id="sellerA"></label><label>Cidade<input id="cityA"></label><label>UF<input id="stateA" value="BA"></label>
+<label>Produção<input id="milk" placeholder="35 kg/dia"></label><label>Situação reprodutiva<input id="repro"></label><label>Preço<input id="price" type="number" min="0" step="0.01"></label>
+<label>Parcelamento<input id="installments" placeholder="Até 15 parcelas"></label><label>Vídeo / YouTube<input id="video" type="url"></label><label>Status<select id="statusA"><option value="available">Disponível</option><option value="sold">Vendido</option><option value="hidden">Oculto</option></select></label>
+</div>
+<label>Descrição<textarea id="description" rows="5"></textarea></label>
+<label class="check"><input id="featured" type="checkbox"> Colocar em destaque</label>
+<div class="photo-box"><strong>Fotos do animal</strong><p>Envie até 8 fotos. A primeira será a capa do anúncio.</p><input id="photos" type="file" multiple accept="image/*"><div id="photoPreview" class="photo-preview"></div></div>
+<div class="form-actions"><button type="button" class="btn btn-danger hidden" id="deleteBtn">Excluir</button><span class="spacer"></span><button type="button" class="btn btn-soft" id="cancelBtn">Cancelar</button><button class="btn btn-primary">Salvar animal</button></div><p id="formMsg"></p>
+</form></dialog>
+<script type="module" src="js/admin.js"></script></body></html>

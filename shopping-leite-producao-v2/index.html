@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shopping Leite & Produção | Classificados Rurais</title>
+<meta name="description" content="Classificados rurais de gado leiteiro e genética. Girolando, Gir, Guzerá, Sindi e muito mais.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark">SL</span><span><strong>SHOPPING</strong><small>LEITE & PRODUÇÃO</small></span></a>
+    <nav><a href="#classificados">Animais</a><a href="#categorias">Categorias</a><a href="anunciar.html">Anunciar</a><a href="#como">Como funciona</a><a class="btn btn-outline" id="topWa" target="_blank">WhatsApp</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">CLASSIFICADOS RURAIS</span>
+      <h1>Genética, produção e bons negócios.</h1>
+      <p>Encontre animais selecionados para leite, reprodução e melhoramento genético, com contato direto e informações completas.</p>
+      <div class="hero-actions"><a href="#classificados" class="btn btn-primary">Ver animais</a><a href="anunciar.html" class="btn btn-light">Quero anunciar</a></div>
+      <div class="hero-stats"><div><strong id="countAvailable">0</strong><span>Disponíveis</span></div><div><strong id="countSellers">0</strong><span>Vendedores</span></div><div><strong id="countFeatured">0</strong><span>Destaques</span></div></div>
+    </div>
+    <div class="search-panel">
+      <span class="eyebrow">BUSCA RÁPIDA</span><h2>Encontre seu próximo animal</h2>
+      <select id="heroBreed"><option value="">Todas as raças</option></select>
+      <select id="heroCategory"><option value="">Todas as categorias</option></select>
+      <select id="heroCity"><option value="">Todas as cidades</option></select>
+      <button class="btn btn-primary" id="heroGo">Buscar classificados</button>
+    </div>
+  </div>
+</section>
+
+<section class="trustbar"><div class="container trustgrid">
+<div>✓ <strong>Animais selecionados</strong><small>Informações completas</small></div>
+<div>✓ <strong>Contato direto</strong><small>Negociação facilitada</small></div>
+<div>✓ <strong>Fotos e vídeos</strong><small>Veja antes de negociar</small></div>
+<div>✓ <strong>Suporte ASJ</strong><small>Atendimento especializado</small></div>
+</div></section>
+
+<section class="section" id="categorias"><div class="container">
+<div class="section-title"><div><span class="eyebrow">NAVEGUE POR PERFIL</span><h2>Categorias</h2></div></div>
+<div class="category-grid">
+<button data-cat="Vaca em lactação">🥛<strong>Vacas em lactação</strong></button>
+<button data-cat="Vaca prenhe">🐄<strong>Vacas prenhes</strong></button>
+<button data-cat="Novilha">🌱<strong>Novilhas</strong></button>
+<button data-cat="Bezerra">🐮<strong>Bezerras</strong></button>
+<button data-cat="Touro">🧬<strong>Reprodutores</strong></button>
+</div></div></section>
+
+<section class="section soft-bg" id="classificados"><div class="container">
+<div class="section-title"><div><span class="eyebrow">OPORTUNIDADES</span><h2>Classificados</h2></div><span id="resultCount" class="muted"></span></div>
+
+<div class="market-layout">
+<aside class="sidebar-filter">
+<h3>Filtrar anúncios</h3>
+<label>Buscar<input id="search" placeholder="Nome, lote, raça..."></label>
+<label>Raça<select id="breed"><option value="">Todas</option></select></label>
+<label>Categoria<select id="category"><option value="">Todas</option></select></label>
+<label>Produtor / vendedor<select id="seller"><option value="">Todos</option></select></label>
+<label>Cidade<select id="city"><option value="">Todas</option></select></label>
+<label>Faixa de preço<select id="priceRange">
+<option value="">Qualquer valor</option><option value="0-8000">Até R$ 8 mil</option><option value="8000-12000">R$ 8 a 12 mil</option><option value="12000-16000">R$ 12 a 16 mil</option><option value="16000-9999999">Acima de R$ 16 mil</option>
+</select></label>
+<label>Status<select id="status"><option value="available">Disponíveis</option><option value="">Todos</option><option value="sold">Vendidos</option></select></label>
+<button class="btn btn-soft" id="clear">Limpar filtros</button>
+</aside>
+
+<div>
+<div class="listing-toolbar"><span id="filterSummary">Mostrando todos os anúncios</span><select id="sort"><option value="featured">Destaques primeiro</option><option value="low">Menor preço</option><option value="high">Maior preço</option><option value="new">Mais recentes</option></select></div>
+<div id="grid" class="animal-grid"></div>
+<div id="empty" class="empty hidden">🐄<h3>Nenhum anúncio encontrado</h3><p>Tente mudar os filtros.</p></div>
+</div>
+</div>
+</div></section>
+
+<section class="section" id="como"><div class="container"><div class="section-title"><div><span class="eyebrow">SIMPLES E DIRETO</span><h2>Como funciona</h2></div></div>
+<div class="steps"><article><span>1</span><h3>Escolha</h3><p>Filtre por raça, categoria, cidade, vendedor e preço.</p></article><article><span>2</span><h3>Veja os detalhes</h3><p>Abra a página do animal com galeria, produção, genética e vídeo.</p></article><article><span>3</span><h3>Faça sua proposta</h3><p>Envie sua proposta ou fale com a equipe pelo WhatsApp.</p></article></div>
+</div></section>
+
+<section class="cta"><div class="container cta-inner"><div><span class="eyebrow">TEM ANIMAL PARA VENDER?</span><h2>Anuncie no Shopping Leite & Produção</h2><p>Cadastre seus animais e alcance compradores interessados em genética e produção.</p></div><a href="anunciar.html" class="btn btn-light">Quero anunciar meu animal</a></div></section>
+
+<footer><div class="container footer-grid"><div><strong>Shopping Leite & Produção</strong><p>Classificados rurais • ASJ Leilões</p></div><a class="btn btn-light" id="footWa" target="_blank">Falar no WhatsApp</a></div></footer>
+<script type="module" src="js/app.js"></script>
+</body></html>

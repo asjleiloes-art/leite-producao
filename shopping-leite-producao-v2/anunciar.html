@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quero anunciar | Shopping Leite & Produção</title><link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<header class="topbar"><div class="container nav"><a class="brand" href="index.html"><span class="brand-mark">SL</span><span><strong>SHOPPING</strong><small>LEITE & PRODUÇÃO</small></span></a><nav><a href="index.html">Início</a><a href="index.html#classificados">Animais</a></nav></div></header>
+<main class="seller-page"><div class="container seller-grid">
+<section><span class="eyebrow">ANUNCIE SEU ANIMAL</span><h1>Coloque sua genética na vitrine.</h1><p>Preencha os dados básicos. Ao enviar, abriremos o WhatsApp com todas as informações organizadas para a equipe do Shopping Leite & Produção.</p>
+<div class="seller-benefits"><div>✓ Fotos e informações completas</div><div>✓ Divulgação organizada</div><div>✓ Contato com compradores</div><div>✓ Atendimento da equipe</div></div></section>
+<form id="sellerForm" class="seller-form">
+<h2>Dados do anúncio</h2>
+<div class="form-grid">
+<label>Seu nome<input id="owner" required></label><label>Telefone<input id="phone" required></label>
+<label>Cidade / UF<input id="sellerCity" required></label><label>Nome do animal<input id="animalName" required></label>
+<label>Raça<select id="sellerBreed"><option>Girolando</option><option>Gir</option><option>Guzerá</option><option>Sindi</option><option>Holandês</option><option>Outra</option></select></label>
+<label>Categoria<select id="sellerCategory"><option>Vaca em lactação</option><option>Vaca prenhe</option><option>Novilha</option><option>Novilha inseminada</option><option>Bezerra</option><option>Touro</option></select></label>
+<label>Produção / informação principal<input id="sellerInfo" placeholder="Ex.: 35 kg de leite/dia"></label><label>Valor pretendido<input id="sellerPrice" placeholder="Ex.: R$ 13.500"></label>
+</div>
+<label>Observações<textarea id="sellerNotes" rows="5" placeholder="Prenhez, genealogia, cria ao pé, registro, etc."></textarea></label>
+<button class="btn btn-primary" type="submit">Enviar dados pelo WhatsApp</button>
+</form>
+</div></main>
+<script type="module" src="js/anunciar.js"></script></body></html>
